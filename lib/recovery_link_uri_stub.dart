@@ -1,0 +1,1 @@
+Uri captureLaunchUri() => Uri.base;
